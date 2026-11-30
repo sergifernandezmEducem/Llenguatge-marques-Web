@@ -1,0 +1,32 @@
+@media only screen and (min-width: 600px){
+    header{
+        padding: 0.5em 4em;
+        #mobile-nav{display: none;}
+        #desktop-nav ul{
+            display: block;
+
+            ul{
+                list-style: none;
+                display: flex;
+                gap: 1em;
+                
+                a{
+                    text-decoration: none;
+                    color: var(--secundaryColor);
+
+                    &.active{
+                        font-weight: bold;
+                        color: black;
+                    }
+                    &:hover{
+                        color: var(--primaryColor);
+                        transition: 0.3s color;
+                    }
+                }
+
+            }
+        }
+    }
+
+    main #features #box-content{flex-direction: row;}
+}
